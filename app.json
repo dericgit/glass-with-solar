@@ -1,0 +1,5 @@
+{
+  "name": "RootHubApp",
+  "displayName": "RootHub App",
+  "sourceExts": ["js", "jsx", "svg", "ts", "tsx"]
+}
